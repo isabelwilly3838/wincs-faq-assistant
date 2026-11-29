@@ -1,3 +1,13 @@
+---
+title: WinCS FAQ Assistant
+emoji: 💬
+colorFrom: purple
+colorTo: pink
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # WinCS FAQ Assistant
 
 An AI chat assistant that answers questions about WinCS **only from the society's FAQ**, shows its sources, says "I don't know" instead of guessing, and handles harmful input safely. It was built with Claude Code and run as a 3-sprint Scrum project.
