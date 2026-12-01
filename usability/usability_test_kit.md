@@ -7,9 +7,9 @@ Run round 1 at the end of Sprint 2 and round 2 at the end of Sprint 3. Use **dif
 2. **Tasks (8 min).** Read each one aloud. Don't help. Note time taken, errors and comments.
    | # | Task | Success = |
    |---|---|---|
-   | T1 | Find out how much it costs to join WinCS. | Gets "free" |
-   | T2 | Find out when and where the weekly meeting is. | Day, time and room |
-   | T3 | Find out how to get a mentor. | Knows when and how to apply |
+   | T1 | Find out how to stay updated on WinCS events. | Finds the WhatsApp community and the "Join the chat" button |
+   | T2 | Find out where upcoming events are listed. | Finds the Events page (womenincstum.github.io/events) |
+   | T3 | Find out whether you can become an active member right now. | Learns applications are closed and reopen in April 2027 |
    | T4 | Ask something you think the bot *won't* know. | Understands the "I don't know" reply and the contact |
    | T5 | Check where the answer to T2 came from. | Opens Sources |
 3. **SUS questionnaire (3 min):** a Google/Microsoft Form with the 10 items below, each on a 1–5 scale.
