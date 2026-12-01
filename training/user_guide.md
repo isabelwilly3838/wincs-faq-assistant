@@ -4,7 +4,7 @@
 **Open it:** _link_ (works on phone and laptop; no login).
 
 ## How to use it
-1. Type your question in the box at the bottom, for example *"When is the next coding workshop?"*. You can also tap an example in the side menu.
+1. Type your question in the box at the bottom, for example *"How can I join WinCS?"*. You can also tap an example in the side menu.
 2. Read the short answer. Tap **Sources** to see which FAQ section it came from.
 3. Tap 👍 or 👎 to tell us whether the answer helped.
 4. Tap **Clear chat** to start again.
